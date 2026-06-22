@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alke Wallet - Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-light">
+    <!-- Navbar Responsivo -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="menu.html">Alke Wallet</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="deposit.html">Depositar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sendmoney.html">Enviar Dinero</a></li>
+                    <li class="nav-item"><a class="nav-link" href="transactions.html">Movimientos</a></li>
+                    <li class="nav-item"><a class="nav-link text-warning" href="login.html">Salir</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Financiero -->
+    <main class="container mt-5">
+        <div class="row">
+            <!-- Tarjeta de Saldo -->
+            <div class="col-md-6 mb-4">
+                <div class="card text-white shadow p-4" style="background: linear-gradient(135deg, #198754, #20c997);">
+                    <h5 class="card-title text-uppercase opacity-75">Saldo Disponible</h5>
+                    <h1 class="display-4 fw-bold" id="balanceDisplay">$500,000</h1>
+                    <p class="card-text"><small>Actualizado en tiempo real</small></p>
+                </div>
+            </div>
+            <!-- Accesos Rápidos -->
+            <div class="col-md-6 mb-4 d-flex flex-column justify-content-between">
+                <div class="row g-3">
+                    <div class="col-6">
+                        <a href="deposit.html" class="btn btn-outline-primary w-100 py-3 shadow-sm fw-bold">➕ Depositar
+                            Fondos</a>
+                    </div>
+                    <div class="col-6">
+                        <a href="sendmoney.html" class="btn btn-outline-primary w-100 py-3 shadow-sm fw-bold">💸 Enviar
+                            Dinero</a>
+                    </div>
+                </div>
+                <div class="card shadow-sm mt-3 p-3">
+                    <h6 class="fw-bold">Resumen de Cuenta</h6>
+                    <p class="text-muted mb-1">Usuario: Juan Pérez</p>
+                    <p class="text-muted mb-0">Cuenta N°: 123456789</p>
+                </div>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Fecha y Hora</th>
+                            <th>Tipo de Operación</th>
+                            <th>Detalle / Destinatario</th>
+                            <th class="text-end">Monto</th>
+                        </tr>
+                    </thead>
+                    <tbody id="transactionTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
